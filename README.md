@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Mahesh</h1>
+<h1 align="center">Hi 👋, I'm Sukhi</h1>
 <h3 align="center">Full Stack Java Developer | Spring Boot | Microservices | React</h3>
 
 ---
@@ -8,8 +8,8 @@
 - 🌱 I’m expanding my skills in **Microservices, AWS Cloud & CI/CD Pipelines**
 - 💬 Ask me about **Java, Spring Boot, Hibernate, JPA, REST APIs, React, MySQL**
 - 👨‍🏫 I like building **real-time projects** & improving **scalable backend architecture**
-- 📫 Reach me at: **your-email@example.com**
-- 💼 LinkedIn: [Your Profile Link](https://www.linkedin.com/in/yourprofile/)
+- 📫 Reach me at: **sukhipatted@gmail.com**
+- 💼 LinkedIn: [https://www.linkedin.com/in/sukhipatted/513257102](https://www.linkedin.com/in/sukhipatted/513257102)
 - 🌐 Portfolio: *Your Portfolio Link (Optional)*
 
 ---
@@ -60,15 +60,15 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Sukhipatted&show_icons=true&theme=tokyonight"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sukhipatted&layout=compact&theme=tokyonight"/>
 </p>
 
 ---
 
 ### 🤝 Connect With Me
 <p align="left">
-<a href="https://linkedin.com/in/yourprofile" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://linkedin.com/in/sukhi-patted-513257102" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:your-sukhipatted@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
